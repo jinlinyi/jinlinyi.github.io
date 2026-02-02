@@ -91,6 +91,59 @@
           </tbody></table>
 
           <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+            <!-- puffin -->
+            <tr onmouseout="puffin_stop()" onmouseover="puffin_start()">
+              <td style="padding:20px;width:25%;vertical-align:middle">
+                <div class="one">
+                  <div class="two" id='puffin_image'><video  width=100% height=100% muted autoplay loop>
+                  <source src="images/projects/puffin/puffin.mp4" type="video/mp4">
+                  Your browser does not support the video tag.
+                  </video></div>
+                  <img src='images/projects/puffin/puffin-static.jpg' width="160">
+                </div>
+                <script type="text/javascript">
+                  function puffin_start() {
+                    document.getElementById('puffin_image').style.opacity = "1";
+                  }
+      
+                  function puffin_stop() {
+                    document.getElementById('puffin_image').style.opacity = "0";
+                  }
+                  puffin_stop()
+                </script>
+              </td>
+              <td width="75%" valign="middle">
+                  <a href="https://kangliao929.github.io/projects/puffin/">
+                  <span class="papertitle">Thinking with Camera: A Unified Multimodal Model for Camera-Centric Understanding and Generation</span>
+                  </a>
+                  <br>
+                  <a href="https://kangliao929.github.io/">Kang Liao</a>, 
+                  <a href="https://wusize.github.io/">Size Wu</a>,
+                  <a href="https://wu-zhonghua.github.io/">Zhonghua Wu</a>,
+                  <strong>Linyi Jin</strong>, 
+                  <a href="https://hans1984.github.io/">Chao Wang</a>, 
+                  <a href="https://yikai-wang.github.io/">Yikai Wang</a>,
+                  <a href="https://scholar.google.com/citations?user=ljt16JkAAAAJ&hl">Fei Wang</a>,
+                  <a href="https://weivision.github.io/">Wei Li</a>,
+                  <a href="https://www.mmlab-ntu.com/person/ccloy/index.html">Chen Change Loy</a>
+                  <br>
+                  <em>ICLR</em> 2026
+                  <br>
+                  
+                  <a href="https://kangliao929.github.io/projects/puffin/">project page</a>
+                  /
+                  <a href="https://arxiv.org/abs/2510.08673">arXiv</a>
+                  /
+                  <a href="./images/projects/puffin/puffin.bibtex">bibtex</a>
+      
+                  <p></p>
+                  <p>
+                    A unified camera-centric multimodal model that extends spatial awareness along the camera dimension.
+                  </p>
+              </td>
+            </tr>
+
+          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
             <!-- eye2eye -->
             <tr onmouseout="eye2eye_stop()" onmouseover="eye2eye_start()">
               <td style="padding:20px;width:25%;vertical-align:middle">
