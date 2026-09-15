@@ -62,6 +62,7 @@
             <td style="padding:20px;width:100%;vertical-align:middle">
               <h2>News</h2>
               <p>
+                - [2026/05] <a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/project-genie-expands/">Street View grounding in Project Genie</a> is launched! <br>
                 - [2025/12] I defended my PhD! <br>
                 - [2025/06] MegaSaM gets Best Paper Honorable Mention award! <br>
                 - [2025/05] I will join Adobe Research as a Research Scientist Intern, working with Zhengqi Li. <br>
@@ -81,6 +82,61 @@
         
 
         
+        <hr>
+          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+              <tr>
+              <td style="padding:20px;width:100%;vertical-align:middle">
+                <h2>Products</h2>
+              </td>
+            </tr>
+          </tbody></table>
+
+          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+            <!-- genie street view -->
+            <tr onmouseout="genie_streetview_stop()" onmouseover="genie_streetview_start()">
+              <td style="padding:20px;width:25%;vertical-align:middle">
+                <div class="one" style="height:90px">
+                  <div class="two" id='genie_streetview_image' style="height:90px"><video  width=100% height=100% muted autoplay loop playsinline>
+                  <source src="images/projects/genie_streetview/genie_streetview.mp4" type="video/mp4">
+                  Your browser does not support the video tag.
+                  </video></div>
+                  <img src='images/projects/genie_streetview/genie_streetview-static.jpg' width="160">
+                </div>
+                <script type="text/javascript">
+                  function genie_streetview_start() {
+                    document.getElementById('genie_streetview_image').style.opacity = "1";
+                  }
+
+                  function genie_streetview_stop() {
+                    document.getElementById('genie_streetview_image').style.opacity = "0";
+                  }
+                  genie_streetview_stop()
+                </script>
+              </td>
+              <td width="75%" valign="middle">
+                  <a href="https://deepmind.google/models/genie/">
+                  <span class="papertitle">Project Genie x Street View</span>
+                  </a>
+                  <br>
+                  Core contributor to Street View grounding in Genie
+                  <br>
+                  <em>Google DeepMind x Google Maps</em>
+                  <br>
+
+                  <a href="https://deepmind.google/models/genie/">project page</a>
+                  /
+                  <a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/project-genie-expands/">blog</a>
+                  /
+                  <a href="https://labs.google/projectgenie">demo</a>
+
+                  <p></p>
+                  <p>
+                    Simulate real-world places with Project Genie and Street View.
+                  </p>
+              </td>
+            </tr>
+          </tbody></table>
+
         <hr>
           <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
               <tr>
