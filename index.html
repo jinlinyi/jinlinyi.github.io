@@ -62,13 +62,18 @@
             <td style="padding:20px;width:100%;vertical-align:middle">
               <h2>News</h2>
               <p>
+                - [2026/12] Released <a href="https://www.guangzhaohe.com/mage/">MAGE</a>, metric depth estimation using accidental rulers! <br>
+                - [2026/10] <a href="https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/">Genie 4</a> is launched! <br>
                 - [2026/05] <a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/project-genie-expands/">Street View grounding in Project Genie</a> is launched! <br>
-                - [2025/12] I defended my PhD! <br>
-                - [2025/06] MegaSaM gets Best Paper Honorable Mention award! <br>
-                - [2025/05] I will join Adobe Research as a Research Scientist Intern, working with Zhengqi Li. <br>
-                - [2025/04] Stereo4D is selected as Oral and MegaSaM is selected as a Best Paper Award Candidate at CVPR 2025! <br>
-                - [2025/03] We've released Stereo4D dataset and MegaSaM code. <br>
-                - [2025/02] Stereo4D and MegaSaM are accepted to CVPR 2025! <br>
+                <span id="news-more" style="display:none;">
+                  - [2025/12] I defended my PhD! <br>
+                  - [2025/06] MegaSaM gets Best Paper Honorable Mention award! <br>
+                  - [2025/05] I will join Adobe Research as a Research Scientist Intern, working with Zhengqi Li. <br>
+                  - [2025/04] Stereo4D is selected as Oral and MegaSaM is selected as a Best Paper Award Candidate at CVPR 2025! <br>
+                  - [2025/03] We've released Stereo4D dataset and MegaSaM code. <br>
+                  - [2025/02] Stereo4D and MegaSaM are accepted to CVPR 2025! <br>
+                </span>
+                <a href="javascript:void(0)" id="news-toggle" onclick="toggleNews()" style="display:inline-block;margin-top:4px;">Show more</a>
                 <!-- - [2024/02] Two papers accepted to CVPR 2024! <br>
                 - [2024/02] I will join <img src="images/Google.png" class="image-inline"/> Google as a Student Researcher, working with <a href="https://www.cs.cornell.edu/~snavely/">Noah Snavely</a> and <a href="https://holynski.org/">Aleksander Hołyński</a>.<br> -->
                 <!-- - [2023/09] I will be a visiting student at <img src="images/NYU_Short_RGB_Color.png" class="image-inline" /> since David is moving there! <br> -->
@@ -76,6 +81,19 @@
                 <!-- - [2023/03] Perspective Fields for Single Image Camera Calibration is selected as a highlight! <br> -->
                 <!-- - [2023/02] Two papers are accepted at CVPR 2023! <br> -->
               </p>
+              <script type="text/javascript">
+                function toggleNews() {
+                  var more = document.getElementById('news-more');
+                  var toggle = document.getElementById('news-toggle');
+                  if (more.style.display === 'none') {
+                    more.style.display = 'inline';
+                    toggle.textContent = 'Show less';
+                  } else {
+                    more.style.display = 'none';
+                    toggle.textContent = 'Show more';
+                  }
+                }
+              </script>
             </td>
           </tr>
         </tbody></table>
@@ -92,6 +110,48 @@
           </tbody></table>
 
           <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+            <!-- genie 4 -->
+            <tr onmouseout="genie4_stop()" onmouseover="genie4_start()">
+              <td style="padding:20px;width:25%;vertical-align:middle">
+                <div class="one">
+                  <div class="two" id='genie4_image'><video  width=100% height=100% muted autoplay loop playsinline>
+                  <source src="images/projects/genie4/genie4.mp4" type="video/mp4">
+                  Your browser does not support the video tag.
+                  </video></div>
+                  <img src='images/projects/genie4/genie4-static.jpg' width="160">
+                </div>
+                <script type="text/javascript">
+                  function genie4_start() {
+                    document.getElementById('genie4_image').style.opacity = "1";
+                  }
+
+                  function genie4_stop() {
+                    document.getElementById('genie4_image').style.opacity = "0";
+                  }
+                  genie4_stop()
+                </script>
+              </td>
+              <td width="75%" valign="middle">
+                  <a href="https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/">
+                  <span class="papertitle">Genie 4: A New Generation of World Simulation</span>
+                  </a>
+                  <br>
+                  Core contributor &middot; The Genie team and collaborators
+                  <br>
+                  <em>Google DeepMind</em> 2026
+                  <br>
+
+                  <a href="https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/">blog</a>
+                  /
+                  <a href="https://deepmind.google/models/genie/">model page</a>
+
+                  <p></p>
+                  <p>
+                    Real-time interactive world simulation with native audio, advanced physics, natural human motion, and steering powered by Gemini models.
+                  </p>
+              </td>
+            </tr>
+
             <!-- genie street view -->
             <tr onmouseout="genie_streetview_stop()" onmouseover="genie_streetview_start()">
               <td style="padding:20px;width:25%;vertical-align:middle">
@@ -114,7 +174,7 @@
                 </script>
               </td>
               <td width="75%" valign="middle">
-                  <a href="https://deepmind.google/models/genie/">
+                  <a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/project-genie-expands/">
                   <span class="papertitle">Project Genie x Street View</span>
                   </a>
                   <br>
@@ -123,11 +183,11 @@
                   <em>Google DeepMind x Google Maps</em>
                   <br>
 
-                  <a href="https://deepmind.google/models/genie/">project page</a>
+                  <a href="https://labs.google/projectgenie">project page</a>
                   /
                   <a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/project-genie-expands/">blog</a>
                   /
-                  <a href="https://labs.google/projectgenie">demo</a>
+                  <a href="https://labs.google/fx/projectgenie">demo</a>
 
                   <p></p>
                   <p>
@@ -147,6 +207,69 @@
           </tbody></table>
 
           <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+            <!-- mage -->
+            <tr onmouseleave="mage_stop()" onmouseenter="mage_start()">
+              <td style="padding:20px;width:25%;vertical-align:middle">
+                <div class="one">
+                  <div class="two" id='mage_image'><video id='mage_video' width=100% height=100% muted loop playsinline preload="auto">
+                  <source src="images/projects/mage/mage.mp4" type="video/mp4">
+                  Your browser does not support the video tag.
+                  </video></div>
+                  <img src='images/projects/mage/mage-static.jpg' width="160">
+                </div>
+                <script type="text/javascript">
+                  function mage_start() {
+                    var el = document.getElementById('mage_image');
+                    var v = document.getElementById('mage_video');
+                    if (el.style.opacity !== "1") {
+                      v.currentTime = 0;
+                      var p = v.play();
+                      if (p !== undefined) { p.catch(function() {}); }
+                      el.style.opacity = "1";
+                    }
+                  }
+
+                  function mage_stop() {
+                    var v = document.getElementById('mage_video');
+                    v.pause();
+                    document.getElementById('mage_image').style.opacity = "0";
+                  }
+                  mage_stop()
+                </script>
+              </td>
+              <td width="75%" valign="middle">
+                  <a href="https://www.guangzhaohe.com/mage/">
+                  <span class="papertitle">MAGE: Metric Agentic Geometry Estimation using Accidental Rulers</span>
+                  </a>
+                  <br>
+                  <a href="https://guangzhaohe.com">Guangzhao He</a>,
+                  <strong>Linyi Jin</strong>,
+                  <a href="https://pratulsrinivasan.github.io/">Pratul P. Srinivasan</a>,
+                  <a href="https://www.cs.cornell.edu/~he93/">Hadar Averbuch-Elor</a>,
+                  <a href="https://www.cs.cornell.edu/~weichiu/">Wei-Chiu Ma</a>,
+                  <a href="https://grgkopanas.github.io/">George Kopanas</a>,
+                  <a href="https://www.cs.cornell.edu/~snavely/">Noah Snavely</a>,
+                  <a href="https://holynski.org/">Aleksander Hołyński</a>,
+                  <a href="https://jonbarron.info/">Jonathan T. Barron</a>,
+                  <a href="https://henzler.github.io/">Philipp Henzler</a>,
+                  <a href="https://dorverbin.github.io/">Dor Verbin</a>
+                  <br>
+                  <em>arXiv</em> 2026
+                  <br>
+
+                  <a href="https://www.guangzhaohe.com/mage/">project page</a>
+                  /
+                  <a href="https://arxiv.org/abs/2612.17342">arXiv</a>
+                  /
+                  <a href="./images/projects/mage/mage.bibtex">bibtex</a>
+
+                  <p></p>
+                  <p>
+                    An agent that measures everyday accidental rulers to label metric depth from in-the-wild videos, and a monocular metric depth model trained on 100K curated frames.
+                  </p>
+              </td>
+            </tr>
+
             <!-- puffin -->
             <tr onmouseout="puffin_stop()" onmouseover="puffin_start()">
               <td style="padding:20px;width:25%;vertical-align:middle">
